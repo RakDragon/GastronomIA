@@ -6,7 +6,6 @@ Punto de entrada de la aplicación Streamlit. Ejecutar con:
 """
 import streamlit as st
 
-# Importamos el cliente para asegurar que el módulo 'config' se ejecute e inicialice todo
 from src.config import client
 from src.state import inicializar_estado
 from src.ui.favoritos_page import render_favoritos_page
@@ -17,14 +16,13 @@ from src.ui.sidebar import render_renombrar_chat_modal, render_sidebar
 
 
 def main() -> None:
-    # Quitamos la llamada a configurar_google_genai() ya que el cliente se autoconfigura al importarse
-    inicializar_estado()
-
-    # Si la URL corresponde a una receta compartida, mostrarla y detener la app.
-    if render_shared_recipe_if_present():
-        return
 
     st.set_page_config(layout="wide")
+    
+    inicializar_estado()
+
+    if render_shared_recipe_if_present():
+        return
 
     opcion_menu = render_sidebar()
     render_renombrar_chat_modal()
