@@ -1,0 +1,26 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+env/
+
+# Datos persistentes generados por la app (favoritos, historial, etc.)
+data/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor / SO
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
