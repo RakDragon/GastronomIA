@@ -54,7 +54,7 @@ gastronomia/
         ├── perfil_salud_page.py   # Page: Health Profile Configuration
         ├── generar_receta_page.py # Page: Recipe Generation Panel
         ├── favoritos_page.py      # Page: Favorite Dishes Gallery
-        └── shared_recipe_view.py  # Public view of shared recipes```
+        └── shared_recipe_view.py  # Public view of shared recipes
 
 
 💻 Local Installation and Setup
